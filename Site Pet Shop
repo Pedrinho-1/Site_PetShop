@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -10,16 +10,19 @@
         body {
             font-family: 'Inter', sans-serif;
         }
-        
+
         .header-bg {
             background-color: #6B46C1;
         }
+
         .footer-bg {
-            background-color: #4A2E8A; 
+            background-color: #4A2E8A;
         }
+
         .text-accent {
             color: #F6AD55;
         }
+
         .btn-primary {
             background-color: #F6AD55;
             color: white;
@@ -27,12 +30,15 @@
             border-radius: 0.5rem;
             transition: background-color 0.3s ease;
         }
+
         .btn-primary:hover {
             background-color: #ED8936;
         }
+
         .card-shadow {
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
+
         .form-input {
             border: 1px solid #CBD5E0;
             border-radius: 0.375rem;
@@ -41,23 +47,14 @@
             box-sizing: border-box;
             margin-bottom: 1rem;
         }
+
         .error-message {
             color: #EF4444;
             font-size: 0.875rem;
             margin-top: -0.75rem;
             margin-bottom: 1rem;
         }
-       
-        .promo-banner {
-            background-color: #4A2E8A;
-            padding: 1rem 0;
-            text-align: center;
-            font-weight: 600;
-            margin-bottom: 2rem;
-        }
-        .promo-banner span {
-            color: #F6AD55; 
-        }
+
         .product-card {
             background-color: white;
             border-radius: 0.75rem;
@@ -67,28 +64,33 @@
             padding: 1rem;
             transition: transform 0.2s ease-in-out;
         }
+
         .product-card:hover {
             transform: translateY(-5px);
         }
+
         .product-card img {
             width: 100%;
-            height: 160px; 
+            height: 160px;
             object-fit: cover;
             border-radius: 0.5rem;
             margin-bottom: 0.75rem;
         }
+
         .price-old {
             text-decoration: line-through;
-            color: #718096; 
+            color: #718096;
             font-size: 0.875rem;
         }
+
         .price-new {
-            color: #38A169; 
+            color: #38A169;
             font-weight: 600;
             font-size: 1.125rem;
         }
+
         .discount-badge {
-            background-color: #EF4444; 
+            background-color: #EF4444;
             color: white;
             font-size: 0.75rem;
             padding: 0.25rem 0.5rem;
@@ -101,10 +103,10 @@
 <body class="bg-gray-100 text-gray-900 flex flex-col min-h-screen">
 
     <header class="header-bg text-white p-4 shadow-md rounded-b-lg">
-        <div class="container mx-auto flex justify-between items-center">
+        <div class="container mx-auto flex flex-wrap justify-between items-center gap-4">
             <h1 class="text-3xl font-bold rounded-md p-2">Mundo Pet</h1>
             <nav>
-                <ul class="flex space-x-6">
+                <ul class="flex flex-wrap gap-6">
                     <li><a href="#home" class="hover:text-gray-200 text-lg">Início</a></li>
                     <li><a href="#servicos" class="hover:text-gray-200 text-lg">Serviços</a></li>
                     <li><a href="#produtos" class="hover:text-gray-200 text-lg">Produtos</a></li>
@@ -114,51 +116,50 @@
             </nav>
         </div>
     </header>
- 
+
     <main class="container mx-auto p-8 flex-grow">
         <section id="home" class="text-center my-12">
-            <div class="flex justify-center space-x-4">
-                <img src="Img/WhatsApp Image 2025-07-08 at 21.49.24.jpeg" alt="" class="w-1/2 rounded-lg shadow-lg"> 
-                <img src="Img/Comportamento-dos-gatos-conheca-9-particularidades-sobre-eles.jpg" alt="" class="w-1/2 rounded-lg shadow-lg">
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <img src="Img/WhatsApp Image 2025-07-08 at 21.49.24.jpeg" alt="Cachorro no Mundo Pet" class="w-full md:w-1/2 rounded-lg shadow-lg object-cover">
+                <img src="Img/Comportamento-dos-gatos-conheca-9-particularidades-sobre-eles.jpg" alt="Gato no Mundo Pet" class="w-full md:w-1/2 rounded-lg shadow-lg object-cover">
             </div>
-            
-             </section>
+        </section>
 
         <section id="categorias" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Nossas Categorias</h2>
             <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 px-8">
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/golden-retriever-1.webp" alt="Ícone Cachorros" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/golden-retriever-1.webp" alt="Ícone Cachorros" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Cachorros</span>
                 </a>
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/04-09_gato_SITE.jpg" alt="Ícone Gatos" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/04-09_gato_SITE.jpg" alt="Ícone Gatos" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Gatos</span>
                 </a>
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/papagaio-verdadeiro.webp" alt="Ícone Pássaros" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/papagaio-verdadeiro.webp" alt="Ícone Pássaros" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Pássaros</span>
                 </a>
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/FJQKkG2XMAQCBJn-1024x1024.jpg" alt="Ícone Peixes" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/FJQKkG2XMAQCBJn-1024x1024.jpg" alt="Ícone Peixes" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Peixes</span>
                 </a>
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/set-of-home-pets-parrot-rabbit-hamster-dog-fish-and-cat-cute-domestic-animals-flat-illustration-isolated-on-white-background-vector.jpg" alt="Ícone Outros Pets" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/set-of-home-pets-parrot-rabbit-hamster-dog-fish-and-cat-cute-domestic-animals-flat-illustration-isolated-on-white-background-vector.jpg" alt="Ícone Outros Pets" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Outros Pets</span>
                 </a>
-                <a href="#" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <img src="Img/a0eb8a36a49b026c44901fa9936fd640.webp" alt="" class="mb-2">
+                <a href="#produtos" class="flex flex-col items-center p-4 border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="Img/a0eb8a36a49b026c44901fa9936fd640.webp" alt="Casa e Jardim" class="mb-2 h-24 w-24 object-cover rounded-md">
                     <span class="text-lg font-medium">Casa & Jardim</span>
                 </a>
             </div>
         </section>
 
-          <section id="produtos" class="my-12 py-12 bg-white rounded-lg card-shadow">
+        <section id="produtos" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Produtos Recomendados para Você</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-8">
                 <article class="product-card">
-                    <img src="Img/16980417-800-auto.webp" alt="">
+                    <img src="Img/16980417-800-auto.webp" alt="Ração Úmida Origem Natural Tasty Gatos Adultos Carne com Legumes">
                     <p class="text-sm text-gray-600 mb-1">Origem Natural</p>
                     <h3 class="text-lg font-semibold mb-2">Ração Úmida Origem Natural Tasty Gatos Adultos Carne com Legumes</h3>
                     <div class="flex items-center justify-center mb-2">
@@ -168,9 +169,9 @@
                     <span class="discount-badge">-10%</span>
                     <p class="text-sm text-gray-500">85 g</p>
                 </article>
-                
+
                 <article class="product-card">
-                    <img src="Img/simparic-20mg-www-hazielpet-com-br11-c6afc65fa002228bac16796971321415-1024-1024.png" alt="">
+                    <img src="Img/simparic-20mg-www-hazielpet-com-br11-c6afc65fa002228bac16796971321415-1024-1024.png" alt="Antipulgas Simparic 5 a 10kg Cães 20mg">
                     <p class="text-sm text-gray-600 mb-1">Simparic</p>
                     <h3 class="text-lg font-semibold mb-2">Antipulgas Simparic 5 a 10kg Cães 20mg</h3>
                     <div class="flex items-center justify-center mb-2">
@@ -182,7 +183,7 @@
                 </article>
 
                 <article class="product-card">
-                    <img src="Img/13435363.webp" alt="">
+                    <img src="Img/13435363.webp" alt="Areia Pipicat Classic para Gatos">
                     <p class="text-sm text-gray-600 mb-1">Pipicat</p>
                     <h3 class="text-lg font-semibold mb-2">Areia Pipicat Classic para Gatos</h3>
                     <div class="flex items-center justify-center mb-2">
@@ -194,7 +195,7 @@
                 </article>
 
                 <article class="product-card">
-                    <img src="Img/7897348203162_3-26005543ae.webp" alt="">
+                    <img src="Img/7897348203162_3-26005543ae.webp" alt="Ração Golden Special para Cães Adultos Frango e Carne">
                     <p class="text-sm text-gray-600 mb-1">Golden</p>
                     <h3 class="text-lg font-semibold mb-2">Ração Golden Special para Cães Adultos Frango e Carne</h3>
                     <div class="flex items-center justify-center mb-2">
@@ -206,8 +207,9 @@
                 </article>
             </div>
             <div class="text-center mt-10">
-                
-        
+                <a href="#contato" class="btn-primary inline-block font-semibold">Solicitar Orçamento</a>
+            </div>
+        </section>
 
         <section id="servicos" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Nossos Serviços</h2>
@@ -251,8 +253,6 @@
             </div>
         </section>
 
-        
-
         <section id="programas" class="my-12 py-12 bg-gray-50 rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Nossos Programas de Benefícios</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-8 max-w-4xl mx-auto">
@@ -264,7 +264,6 @@
                         <li>Brindes exclusivos nas lojas físicas</li>
                         <li>Novas ofertas toda semana</li>
                     </ul>
-                    
                 </article>
                 <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
                     <h3 class="text-2xl font-semibold mb-3">Compra Programada</h3>
@@ -275,42 +274,34 @@
                         <li>Totalmente flexível: edite produtos, datas de entrega, pause ou cancele a qualquer momento.</li>
                         <li>10% OFF em serviços Pet Anjo (parceiros).</li>
                     </ul>
-                     </article>
+                </article>
             </div>
         </section>
-
-        
 
         <section id="galeria" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Nossos Clientes Felizes</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-8">
-                <img src="Img/shih_tzu_2.jpeg" alt="Shih Tzu feliz" class="rounded-lg shadow-md">
-                <img src="Img/6_cacatua_22643_5_600.jpg" alt="Cacatua colorida" class="rounded-lg shadow-md">
-                <img src="Img/dois-filhotes-de-coelho-petlove.jpg" alt="Dois filhotes de coelho" class="rounded-lg shadow-md">
-                <img src="Img/Halloween-e-gatos-pretos.jpg" alt="Gato preto" class="rounded-lg shadow-md">
-                <img src="Img/pngtree-three-yorkshire-terriers-are-on-a-black-background-picture-image_2879661 (1).jpg" alt="Cachorro brincando" class="rounded-lg shadow-md">
-                <img src="Img/jabuti-960x609.jpg" alt="Jabuti" class="rounded-lg shadow-md">
+                <img src="Img/shih_tzu_2.jpeg" alt="Shih Tzu feliz" class="rounded-lg shadow-md w-full h-60 object-cover">
+                <img src="Img/6_cacatua_22643_5_600.jpg" alt="Cacatua colorida" class="rounded-lg shadow-md w-full h-60 object-cover">
+                <img src="Img/dois-filhotes-de-coelho-petlove.jpg" alt="Dois filhotes de coelho" class="rounded-lg shadow-md w-full h-60 object-cover">
+                <img src="Img/Halloween-e-gatos-pretos.jpg" alt="Gato preto" class="rounded-lg shadow-md w-full h-60 object-cover">
+                <img src="Img/pngtree-three-yorkshire-terriers-are-on-a-black-background-picture-image_2879661 (1).jpg" alt="Cachorro brincando" class="rounded-lg shadow-md w-full h-60 object-cover">
+                <img src="Img/jabuti-960x609.jpg" alt="Jabuti" class="rounded-lg shadow-md w-full h-60 object-cover">
             </div>
-            <div class="text-center mt-10">
-                </div>
         </section>
-
-        
 
         <section id="sobre" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Paixão por Pets, Cuidado e Carinho.</h2>
-            <div class="max-w-3xl mx-auto px-8 text-lg text-gray-700 leading-relaxed">
-              </left>  <p class="mb-4">O Mundo Pet nasceu da paixão incondicional por animais e do desejo de oferecer um local onde seus melhores amigos recebam o cuidado e a atenção que merecem. Há mais de 10 anos, dedicamo-nos a criar um ambiente seguro, divertido e acolhedor para todos os pets. <br>Nossa equipe é formada por profissionais experientes e apaixonados, desde veterinários e adestradores até tosadores e cuidadores, todos comprometidos com o bem-estar e a felicidade do seu companheiro. Acreditamos que cada pet é único e merece um tratamento personalizado.</p>
+            <div class="max-w-3xl mx-auto px-8 text-lg text-gray-700 leading-relaxed text-left">
+                <p class="mb-4">O Mundo Pet nasceu da paixão incondicional por animais e do desejo de oferecer um local onde seus melhores amigos recebam o cuidado e a atenção que merecem. Há mais de 10 anos, dedicamo-nos a criar um ambiente seguro, divertido e acolhedor para todos os pets. Nossa equipe é formada por profissionais experientes e apaixonados, desde veterinários e adestradores até tosadores e cuidadores, todos comprometidos com o bem-estar e a felicidade do seu companheiro. Acreditamos que cada pet é único e merece um tratamento personalizado.</p>
                 <p>Utilizamos produtos de alta qualidade e técnicas modernas para garantir a saúde, higiene e alegria dos animais que nos são confiados. Venha nos conhecer e faça parte da família Mundo Pet!</p>
             </div>
         </section>
 
-        
-        
         <section id="contato" class="my-12 py-12 bg-white rounded-lg card-shadow">
             <h2 class="text-4xl font-bold text-center mb-10 text-accent">Faça Seu Cadastro</h2>
             <div class="max-w-xl mx-auto px-8">
-                <form id="contactForm" class="space-y-6">
+                <form id="contactForm" class="space-y-6" novalidate>
                     <div>
                         <label for="nome" class="block text-lg font-medium text-gray-700 mb-2">Nome Completo:</label>
                         <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome completo" required minlength="3">
@@ -342,14 +333,83 @@
                     <div>
                         <label for="descricao_projeto" class="block text-lg font-medium text-gray-700 mb-2">Descrição do Projeto/Necessidade:</label>
                         <textarea id="descricao_projeto" name="descricao_projeto" rows="5" class="form-input" placeholder="Descreva o que você precisa..." required minlength="20"></textarea>
-                        <p id="descricaoProjetoError" class="error-message hidden">Por favor, digite uma descrição.
+                        <p id="descricaoProjetoError" class="error-message hidden">Por favor, digite uma descrição com pelo menos 20 caracteres.</p>
                     </div>
                     <button type="submit" class="btn-primary w-full text-xl font-semibold rounded-md">Solicitar Contato</button>
-                    <p id="formSuccess" class="text-green-600 text-center mt-4 hidden">Sua mensagem foi enviada com sucesso!</p>
+                    <p id="formSuccess" class="text-green-600 text-center mt-4 hidden font-semibold">Sua mensagem foi enviada com sucesso!</p>
                 </form>
             </div>
         </section>
     </main>
 
-       </body>
+    <footer class="footer-bg text-white p-6 text-center rounded-t-lg">
+        <p class="text-sm">&copy; 2026 Mundo Pet. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const nome = document.getElementById('nome');
+            const telefone = document.getElementById('telefone');
+            const email = document.getElementById('email');
+            const tipoServico = document.getElementById('tipo_servico');
+            const descricao = document.getElementById('descricao_projeto');
+            const successMsg = document.getElementById('formSuccess');
+
+            const nomeError = document.getElementById('nomeError');
+            const telefoneError = document.getElementById('telefoneError');
+            const emailError = document.getElementById('emailError');
+            const tipoServicoError = document.getElementById('tipoServicoError');
+            const descricaoError = document.getElementById('descricaoProjetoError');
+
+            const phoneRegex = /^\(\d{2}\)\s?\d{4,5}-\d{4}$/;
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            let isValid = true;
+
+            if (nome.value.trim().length < 3) {
+                nomeError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                nomeError.classList.add('hidden');
+            }
+
+            if (!phoneRegex.test(telefone.value.trim())) {
+                telefoneError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                telefoneError.classList.add('hidden');
+            }
+
+            if (!emailRegex.test(email.value.trim())) {
+                emailError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                emailError.classList.add('hidden');
+            }
+
+            if (!tipoServico.value) {
+                tipoServicoError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                tipoServicoError.classList.add('hidden');
+            }
+
+            if (descricao.value.trim().length < 20) {
+                descricaoError.classList.remove('hidden');
+                isValid = false;
+            } else {
+                descricaoError.classList.add('hidden');
+            }
+
+            if (isValid) {
+                successMsg.classList.remove('hidden');
+                this.reset();
+            } else {
+                successMsg.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
 </html>
